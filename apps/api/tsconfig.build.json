@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "rootDir": "./src"
+  },
+  "exclude": [
+    "node_modules",
+    "dist",
+    "coverage",
+    "test",
+    "**/*.spec.ts",
+    "**/*.e2e-spec.ts",
+    "vitest.config.mts",
+    "vitest.e2e.config.mts",
+    "vitest.shared.mts"
+  ]
+}
