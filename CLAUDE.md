@@ -16,7 +16,7 @@ Instruções específicas para o Claude Code neste repositório. As regras gerai
 - Apresente um plano antes de mudanças estruturais relevantes — schema/migrations, novas entidades, módulos, pacotes, dependências, contratos, autenticação, convenção de pastas ou regra de negócio — e aguarde aprovação explícita.
 - **Não altere decisões aprovadas sem autorização explícita.** Isso inclui a separação Next.js/NestJS, o BFF, o acesso exclusivo ao banco pelo NestJS, os contratos Zod, a autenticação JWT, o modelo de dados, o financeiro e as análises canônicas.
 - Não registre novas decisões em `docs/DECISIONS.md` por conta própria.
-- O projeto está em fase de documentação: não inicialize Next.js/NestJS, não instale dependências, não crie migrations e não implemente código sem solicitação explícita.
+- O projeto já tem documentação e arquitetura aprovadas, monorepo pnpm configurado e as aplicações `apps/web` (Next.js) e `apps/api` (NestJS) inicializadas. Prisma, PostgreSQL, migrations, autenticação e módulos de negócio ainda não estão implementados: não os implemente sem solicitação explícita e aprovação prévia.
 
 ## Commits
 

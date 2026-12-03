@@ -1,6 +1,6 @@
 # Arquitetura — Edumanager V2
 
-**Status:** arquitetura aprovada em 2026-12-03. Implementação não iniciada.
+**Status:** arquitetura aprovada em 2026-12-03. Fundação implementada (apps/web e apps/api inicializados, sem Prisma/PostgreSQL, autenticação ou módulos de negócio).
 **Decisões e pendências:** [DECISIONS.md](DECISIONS.md).
 **Escopo do produto:** [README.md](../README.md).
 

@@ -7,7 +7,7 @@
 > Detalhes técnicos de implementação ficam em [ARCHITECTURE.md](ARCHITECTURE.md).
 
 **Última atualização:** 2026-12-03
-**Status do projeto:** arquitetura aprovada; implementação não iniciada.
+**Status do projeto:** arquitetura aprovada; fundação implementada (apps/web e apps/api inicializados, sem Prisma/PostgreSQL, autenticação ou módulos de negócio).
 
 ---
 

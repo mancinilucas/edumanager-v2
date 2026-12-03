@@ -21,7 +21,7 @@ O Edumanager V2 é uma aplicação de gestão para um curso de redação prepara
 - A V1 (`edumanager-fs`) é referência **funcional e visual**, não arquitetural. Não há compartilhamento de código, pacotes ou histórico entre os repositórios, e código da V1 não deve ser copiado.
 - Fora de escopo: multi-tenancy, portal do aluno, múltiplos usuários, RBAC, pagamento online, cálculos proporcionais de mensalidade.
 
-**Status atual:** arquitetura aprovada; implementação **não iniciada**. Não existem Next.js, NestJS, dependências instaladas, migrations ou código de aplicação. Não inicialize projetos, não instale dependências, não crie migrations e não implemente funcionalidades sem solicitação explícita e aprovação prévia.
+**Status atual:** arquitetura aprovada; fundação implementada. Existem as aplicações Next.js (`apps/web`) e NestJS (`apps/api`) inicializadas, com dependências instaladas e sem Prisma, PostgreSQL, migrations, autenticação ou módulos de negócio. Não inicialize novos projetos, não instale dependências, não crie migrations e não implemente funcionalidades sem solicitação explícita e aprovação prévia.
 
 ---
 
