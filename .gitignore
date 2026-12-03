@@ -1,0 +1,45 @@
+# Dependências
+node_modules/
+.pnpm-store/
+
+# Build e artefatos
+dist/
+build/
+out/
+.next/
+.turbo/
+.nest/
+*.tsbuildinfo
+
+# Testes e cobertura
+coverage/
+test-results/
+playwright-report/
+blob-report/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Caches
+.cache/
+.eslintcache
+
+# Editores e sistema operacional
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Ferramentas locais e deploy
+.local/
+.vercel/
